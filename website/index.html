@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rutuja Naik's Skincare Mentor AI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>🌸 Rutuja Naik's Skincare Mentor AI</h1>
+    <p>Personalised skincare guidance, step by step.</p>
+    <a id="partyrockBtn" class="btn" href="#" target="_blank" rel="noopener">✨ Open the AI Mentor (PartyRock)</a>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>🧴 Quick Routine Builder</h2>
+      <div class="grid">
+        <label>Your name
+          <input id="name" type="text" placeholder="e.g. Priya">
+        </label>
+        <label>Skin type
+          <select id="skinType">
+            <option value="oily">Oily</option>
+            <option value="dry">Dry</option>
+            <option value="combination">Combination</option>
+            <option value="normal">Normal</option>
+            <option value="sensitive">Sensitive</option>
+          </select>
+        </label>
+        <label>Main concern
+          <select id="concern">
+            <option value="acne">Acne / breakouts</option>
+            <option value="pigmentation">Pigmentation / tanning</option>
+            <option value="dullness">Dullness</option>
+            <option value="dryness">Dryness</option>
+            <option value="ageing">Early signs of ageing</option>
+          </select>
+        </label>
+        <label>Time available
+          <select id="time">
+            <option value="3">Under 5 min</option>
+            <option value="5">5 - 10 min</option>
+            <option value="10">10+ min</option>
+          </select>
+        </label>
+      </div>
+      <button id="buildBtn" class="btn">Build my routine</button>
+      <div id="result" class="result" hidden></div>
+    </section>
+
+    <section class="card">
+      <h2>🛡️ Safety First</h2>
+      <ol>
+        <li>Patch test every new product on your inner forearm for 24 hours.</li>
+        <li>Introduce one new product at a time, about every 1-2 weeks.</li>
+        <li>Use sunscreen every morning, even indoors or on cloudy days.</li>
+        <li>See a dermatologist for severe, painful, persistent or worsening skin issues, or if you are pregnant or on prescription medication.</li>
+      </ol>
+      <p class="small">This site gives general skincare education. It does not diagnose, treat or cure any medical condition.</p>
+    </section>
+  </main>
+
+  <footer>Powered by Cloud Messenger ☁️</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
